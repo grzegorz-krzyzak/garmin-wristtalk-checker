@@ -1,0 +1,3 @@
+# Unit tests (Run No Evil): tools/build.sh test
+project.manifest = manifest.xml
+base.sourcePath = source/wristtalk-ui;source/wristtalk-device;source/logic;source/ui;source/app;tests

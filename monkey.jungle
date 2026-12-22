@@ -1,0 +1,3 @@
+# WristTalk Checker - the app (the preview keeps its own preview-<n>.jungle)
+project.manifest = manifest.xml
+base.sourcePath = source/wristtalk-ui;source/wristtalk-device;source/logic;source/ui;source/app

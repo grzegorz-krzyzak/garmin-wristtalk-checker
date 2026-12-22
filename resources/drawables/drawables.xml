@@ -1,0 +1,6 @@
+<drawables>
+    <!-- WristTalk's mark in the Checker's green #00AA55 (WristTalk: blue, beta orange, Preview purple) -->
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" dithering="none"/>
+    <!-- The watch's own START hint, as WristTalk draws it (shape and place come with each watch's build) -->
+    <bitmap id="StartHint" personality="system_icon_dark__hint_button_right_top"/>
+</drawables>

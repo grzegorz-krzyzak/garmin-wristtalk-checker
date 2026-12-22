@@ -1,0 +1,62 @@
+<strings>
+    <string id="AppName">WristTalk Checker</string>
+    <!-- The profile's first model name: resources-<device>/strings/model.xml (tools/resources.py) -->
+    <string id="Watch">this watch</string>
+
+    <!-- The test -->
+    <string id="IntroMain">Check if your watch can run WristTalk.</string>
+    <string id="IntroHint">It records a few words and plays them back. Your voice isn't saved or sent.</string>
+    <string id="IntroStart">Press START to begin</string>
+    <string id="PressAndSay">Press START and say:</string>
+    <string id="Phrase">Testing, one, two, three.</string>
+    <string id="PressWhenDone">Press START when done</string>
+    <string id="PlayingBack">Playing:</string>
+    <string id="HeardYourself">Did you hear yourself?</string>
+    <string id="NotHeardMain">Didn't hear it?</string>
+    <string id="NotHeardHint">Hold the watch closer to your ear. The test plays as loud as WristTalk can.</string>
+    <string id="TryAgain">Press START to retry</string>
+
+    <!-- The verdict -->
+    <string id="ReadyMain">Your watch has what WristTalk needs.</string>
+    <string id="ReadyHint">WristTalk also needs Home Assistant.</string>
+    <string id="UnconfirmedMain">Could not confirm the sound.</string>
+    <string id="UnconfirmedHint">The watch reported no errors, but you didn't hear it.</string>
+    <string id="NotReadyMain">WristTalk can't run on this watch.</string>
+    <string id="NotReadyHintRecord">It can't record your voice the way WristTalk needs.</string>
+    <string id="NotReadyHintPlay">It can't play sound the way WristTalk needs.</string>
+    <string id="HelpUsStart">Press START to help us</string>
+
+    <!-- Help us -->
+    <string id="HelpMain">Help bring WristTalk to more watches.</string>
+    <string id="HelpHint">If you'd like to help, photograph the screens it shows and send them to us.</string>
+    <string id="Continue">Press START to continue</string>
+    <string id="Photo1Main">Photo 1</string>
+    <string id="Photo1Hint">The grid comes next. Photograph that screen, with the microphone sign at its edge.</string>
+    <string id="ShowGrid">Press START for the grid</string>
+    <string id="Photo">Photo</string>
+    <string id="YourWatch">Your watch</string>
+    <string id="Part">Part</string>
+    <string id="Software">Software</string>
+    <string id="SoundOk">Sound: OK</string>
+    <string id="SoundUnconfirmed">Sound: not confirmed</string>
+    <string id="ThanksMain">Thank you!</string>
+    <string id="ThanksHint">Send the photos to:</string>
+    <string id="ThanksAddress">wristtalk.app@gmail.com</string>
+    <string id="Resume">Continue where you left off?</string>
+
+    <!-- LTE -->
+    <string id="LteNoPhoneMain">Turn off Bluetooth on your phone.</string>
+    <string id="LteNoPhoneHint">The LTE test starts once the watch disconnects from your phone.</string>
+    <string id="LteBothMain">Turn off Bluetooth on your phone and Wi-Fi on the watch.</string>
+    <string id="LteBothHint">Then the test starts. You may leave the app for Wi-Fi and come back.</string>
+    <string id="LteWifiLeft">Now turn off Wi-Fi on the watch.</string>
+    <string id="LteWifiHint">The LTE test starts once it's off. You may leave the app for Wi-Fi and come back.</string>
+    <string id="LtePhoneLeft">Now turn off Bluetooth on your phone.</string>
+    <string id="LteLeftHint">The LTE test starts once it's off.</string>
+    <string id="LtePlan">inReach plan?</string>
+    <string id="No">No</string>
+    <string id="Yes">Yes</string>
+    <string id="DontKnow">Don't know</string>
+    <string id="LteChecking">Checking LTE...</string>
+    <string id="UpTo">Up to</string>
+</strings>
