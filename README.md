@@ -41,5 +41,8 @@ launcher icons at each watch's size: `python3 tools/icons.py` (needs Pillow).
 
 ## License
 
-Apache License 2.0 - see `LICENSE` and `NOTICE`. A personal, non-commercial hobby project by a private individual.
-Not affiliated with or endorsed by Garmin, the Open Home Foundation or Home Assistant.
+Apache License 2.0 - see `LICENSE` and `NOTICE`. The names "WristTalk" and "WristTalk Checker" and the icon are not
+covered by the licence: a modified or republished copy must use its own name and icon.
+
+A personal, non-commercial hobby project by a private individual. Not affiliated with or endorsed by Garmin, the Open
+Home Foundation or Home Assistant.
